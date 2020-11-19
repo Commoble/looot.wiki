@@ -20,16 +20,17 @@ This loot function can be used in a standard loot table function block:
 ```
 {
 	"function": "looot:name_enchanted_item",  // tells the loot table loader which function this is
-	"minor_style": {Formatting}  // optional field, sets the style of 1-2 enchantment names, or defaults to light blue text if not present
-	"major_style": {Formatting}  // optional field, sets the style of 3+ enchantment names, or defaults to light purple text if not present
+	"ignore_enchantments": boolean, // optional field, defaults to false
+	"minor_style": {Formatting},  // optional field, sets the style of 1-2 enchantment names, or defaults to light blue text if not present
+	"major_style": {Formatting},  // optional field, sets the style of 3+ enchantment names, or defaults to light purple text if not present
 }
 ```
+Where
+* If "ignore_enchantments" is true, the item will receive an "epic name" even if the item has fewer than three enchantments or is unenchanted
+* "minor_style" and "major_style" are formatting objects
+  * [The specification for the Formatting objects can be found here, under the Formatting section of the text component specification](https://minecraft.gamepedia.com/Raw_JSON_text_format#Java_Edition)
+* [Further documentation on loot table jsons and loot table functions can be found on the minecraft wiki](https://minecraft.gamepedia.com/Loot_table)
 
-The specification for the Formatting objects can be found here, under the Formatting section of the text component specification
-https://minecraft.gamepedia.com/Raw_JSON_text_format#Java_Edition
-
-Further documentation on loot table jsons and loot table functions can be found here:
-https://minecraft.gamepedia.com/Loot_table
 
 An example of a full loot table json that uses this function:
 
