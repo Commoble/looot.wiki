@@ -6,7 +6,7 @@ The format for this loot function is as follows:
 
 ```
 {
-	"function": "looot:apply_functions_if_item_has_tag", // tells the loot table loader which function this is
+	"function": "looot:apply_functions_if_tagged", // tells the loot table loader which function this is
 	"tag": "namespace:tagname", // the namespaced ID of the tag to check
 	"functions": [list of {loot function object}s] // the functions that will be applied if the item belongs to the given tag
 }
