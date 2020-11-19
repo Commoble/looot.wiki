@@ -37,7 +37,7 @@ These files have the following rules:
 * When a random name is generated for an item, the word for a prefix, noun, or suffix is randomly selected from a pool of words relevant to that item.
 * This pool of words is assembled by the tags that the item belongs to.
 * For each item tag that the item belongs to, the name words specified by files with the same file ID as that tag are added to the pool.
-** For example, if an item belonged to the "forge:weapons/wooden" tag, then a prefix word file with the file ID "forge:weapons/wooden" would have its words included in the word pool for the prefixes.
+  * For example, if an item belonged to the "forge:weapons/wooden" tag, then a prefix word file with the file ID "forge:weapons/wooden" would have its words included in the word pool for the prefixes.
 * The relevant "all" word list is also added to the pool, regardless of the item (see below for more details on the "all" word lists)
 * A word is then randomly selected from this pool, all words having equal weight.
 
