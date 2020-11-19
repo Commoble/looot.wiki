@@ -12,3 +12,6 @@ Looot is a minecraft forge library mod that adds additional loot functions and o
 * [An example mod that makes use of looot's loot table utilities is viewable here](https://github.com/Commoble/looot/tree/1.16.4/src/examplemod)
 * The example mod is not included with published looot mod jars; however, if this github repository is forked, the example mod will be loaded if you run the mod workspace via an IDE.
 * The example mod replaces the loot tables of common blocks to drop items using looot's additional loot functions to showcase how they can be used.
+
+# Using Looot in a dev environment
+* [See Maven Information](https://github.com/Commoble/looot/wiki/Maven-Information)
