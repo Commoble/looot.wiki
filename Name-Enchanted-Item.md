@@ -44,7 +44,7 @@ An example of a full loot table json that uses this function:
 			[
 				{
 					"type": "minecraft:loot_table",
-					"name": "looot:subtables/weapons",
+					"name": "loootexamplemod:subtables/weapons",
 					"functions":
 					[
 						{
@@ -78,4 +78,5 @@ An example of a full loot table json that uses this function:
 		}
 	]
 }
+
 ```
