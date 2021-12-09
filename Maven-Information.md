@@ -12,8 +12,8 @@ dependencies {
 }
 ```
 Where
-* `${looot_branch}` is e.g. e.g. `looot-1.16.4`
-* `${looot_version}` is e.g. `1.0.0.0`
+* `${looot_branch}` is e.g. e.g. `looot-1.18`
+* `${looot_version}` is e.g. `1.1.0.0`
 
 # Cursemaven Alternate Repository
 
