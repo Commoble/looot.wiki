@@ -4,6 +4,9 @@ Looot is a minecraft forge library mod that adds additional loot functions and o
 * [looot:apply_functions_if_tagged](https://github.com/Commoble/looot/wiki/Apply-Functions-if-Tagged)
 * [looot:name_enchanted_item](https://github.com/Commoble/looot/wiki/Name-Enchanted-Item)
 
+# Global Loot Modifiers
+* [looot:add_table](https://github.com/Commoble/looot/wiki/Add-Table)
+
 # Data Loaders
 * [/looot/enchantment_name_limits/](https://github.com/Commoble/looot/wiki/Enchantment-Name-Limits-Data-Loader)
 * [/looot/namewords/](https://github.com/Commoble/looot/wiki/Name-Word-Data-Loader)
