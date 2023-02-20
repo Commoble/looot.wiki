@@ -29,3 +29,8 @@ For example, the following loot modifier rolls the `workshopsofdoom:subtables/ex
   "table": "workshopsofdoom:subtables/extra_pillager_outpost_loot"
 }
 ```
+
+## Changelog
+| Version | Changelog
+|-|-
+| 1.19.2-1.2.0.0 | Added "looot:add_table" global loot modifier
